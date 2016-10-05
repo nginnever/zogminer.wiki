@@ -1,5 +1,3 @@
-## Blake2b
+## Theory
 
-### Theory
-
-### References
+## References
