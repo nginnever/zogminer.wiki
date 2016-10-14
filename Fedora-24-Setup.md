@@ -23,7 +23,7 @@ $ sudo dnf install kmod redhat-lsb kernel-headers
 
 Download AMD Crimson driver:
 
-[[AMD Download||http://support.amd.com/en-us/download/desktop?os=Linux+x86]]
+[AMD Download](http://support.amd.com/en-us/download/desktop?os=Linux+x86)
 
 Extract drivers:
 
@@ -52,6 +52,8 @@ $ ./do_install
 ```
 
 When asked, select option 2 - Install Driver 15.302.
+
+
 
 Select Recommended for class of installation.
 
