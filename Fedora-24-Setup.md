@@ -73,7 +73,6 @@ $ sudo reboot
 If you have a headless system, try to  install and configure xorg-video-dummy to make system believe a monitor is installed:
 
 ```
-$ sudo apt-get install xserver-xorg-video-dummy
 $ sudo gedit /etc/X11/xorg.conf  (or your preferred editor ex. nano)
 ```
 
