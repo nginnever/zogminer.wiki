@@ -75,6 +75,8 @@ Once the installation is completed successfully, you'll need to reboot.
 ```
 $ sudo reboot
 ```
+Note, any new kernel updates downloaded using "dnf update" will break your AMD drivers.
+You must first uninstall the drivers, and then install them again to rebuild the new kernel module.
 
 ## Headless Systems (Unconfirmed)
 
