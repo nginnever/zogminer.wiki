@@ -1,7 +1,7 @@
 ## Install OpenCL/OpenGL  
 ```
 $ sudo dnf install opencl-headers opencl-filesystem opencl-utils \
-                   clinfo clpeak ocl-icd mesa-libGL mesa-libGL-devel
+      clinfo clpeak ocl-icd mesa-libGL mesa-libGL-devel
 ```
 
 Run clinfo. If 0 devices are found, you may need to install the proper GPU vendor drivers.  
