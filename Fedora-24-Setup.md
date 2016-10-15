@@ -3,6 +3,12 @@
 $ sudo dnf install opencl-headers opencl-filesystem opencl-utils clinfo clpeak ocl-icd mesa-libGL mesa-libGL-devel
 ```
 
+Run clinfo. If 0 devices are found, you may need to install the proper GPU vendor drivers.  
+See below for installing AMD Drivers to enable OpenCL support.  
+```
+$ clinfo
+```
+
 ## Install AMD Drivers
 Instruction below have been verified using: AMD FX-8800P Radeon R7, 12 Compute Cores 4C+8G
 
