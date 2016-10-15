@@ -10,7 +10,9 @@ $ clinfo
 ```
 
 ## Install AMD Drivers
-Instruction below have been verified using: AMD FX-8800P Radeon R7, 12 Compute Cores 4C+8G
+Instruction below have been verified using:  
+ AMD FX-8800P Radeon R7, 12 Compute Cores 4C+8G
+ (using Linux kernel version 4.7)
 
 Required packages to build radeon-crimson driver:
 
