@@ -15,6 +15,8 @@ Instruction below have been verified using:
  AMD FX-8800P Radeon R7, 12 Compute Cores 4C+8G
  (using Linux kernel version 4.7)
 
+These instructions are based from [AMD Catalyst Graphics Driver Installer Notes](http://www2.ati.com/relnotes/amd-catalyst-graphics-driver-installer-notes-for-linux-operating-systems.pdf).
+
 Required packages to build radeon-crimson driver:
 
 ```
@@ -78,6 +80,18 @@ $ sudo reboot
 ```
 Note, any new kernel updates downloaded using "dnf update" will break your AMD drivers.
 You must first uninstall the drivers, and then install them again to rebuild the new kernel module.
+
+## Uninstall AMD Drivers
+```
+$ sudo /usr/share/ati/amd-uninstall.sh
+$ sudo reboot
+```
+Make sure the kernel module is not present.
+```
+$ sudo lsmod | grep fglrx
+```
+
+
 
 ## Headless Systems (Unconfirmed)
 
