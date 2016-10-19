@@ -83,8 +83,9 @@ You must first uninstall the drivers, and then install them again to rebuild the
 
 ## Uninstall AMD Drivers
 ```
-$ sudo /usr/share/ati/amd-uninstall.sh
-$ sudo reboot
+$ su
+$ /usr/share/ati/amd-uninstall.sh
+$ reboot
 ```
 Make sure the kernel module is not present.
 ```
