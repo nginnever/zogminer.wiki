@@ -1,4 +1,4 @@
-## Install OpenCL 1.1 / OpenGL using DNF
+## Install Fedora packaged OpenCL / OpenGL
 ```
 $ sudo dnf install opencl-headers opencl-filesystem opencl-utils \
       clinfo clpeak ocl-icd mesa-libGL mesa-libGL-devel
@@ -9,9 +9,10 @@ See below for installing AMD Drivers to enable OpenCL support.
 ```
 $ clinfo
 ```
-## Install OpenCL 2.0 / OpenGL using AMP APP SDK 3.0
-TODO, describe AMD APP SDK install.
+## Install OpenCL 2.0 / OpenGL (AMP APP SDK 3.0)
 http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/
+TODO, describe AMD APP SDK install.
+
 
 ## Install AMD Drivers
 Instruction below have been verified using:  
